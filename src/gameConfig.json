@@ -1,0 +1,220 @@
+{
+ "screenSize": {
+  "width": {
+   "value": 960,
+   "type": "number",
+   "description": "Game width in pixels"
+  },
+  "height": {
+   "value": 540,
+   "type": "number",
+   "description": "Game height in pixels"
+  }
+ },
+ "debugConfig": {
+  "debug": {
+   "value": false,
+   "type": "boolean",
+   "description": "Enable debug mode"
+  }
+ },
+ "renderConfig": {
+  "pixelArt": {
+   "value": true,
+   "type": "boolean",
+   "description": "Enable pixel art rendering"
+  },
+  "spriteScale": {
+   "value": 4,
+   "type": "number",
+   "description": "Pixel scale applied to every procedurally painted sprite"
+  }
+ },
+ "playerConfig": {
+  "maxHealth": {
+   "value": 100,
+   "type": "number",
+   "description": "Player max health"
+  },
+  "walkSpeed": {
+   "value": 200,
+   "type": "number",
+   "description": "Player walk speed"
+  },
+  "jumpPower": {
+   "value": 620,
+   "type": "number",
+   "description": "Player jump power"
+  },
+  "gravityY": {
+   "value": 1200,
+   "type": "number",
+   "description": "Gravity Y value"
+  },
+  "attackDamage": {
+   "value": 25,
+   "type": "number",
+   "description": "Player attack damage"
+  },
+  "hurtingDuration": {
+   "value": 100,
+   "type": "number",
+   "description": "Hurt animation duration (ms)"
+  },
+  "invulnerableTime": {
+   "value": 1000,
+   "type": "number",
+   "description": "Invulnerability after hit (ms)"
+  }
+ },
+ "ultimateConfig": {
+  "cooldown": {
+   "value": 8000,
+   "type": "number",
+   "description": "Ultimate cooldown (ms)"
+  },
+  "damage": {
+   "value": 100,
+   "type": "number",
+   "description": "Ultimate damage"
+  }
+ },
+ "characterConfig": {
+  "defaultCharacter": {
+   "value": "Arc",
+   "type": "string",
+   "description": "Default character name"
+  }
+ },
+ "switchConfig": {
+  "cooldown": {
+   "value": 350,
+   "type": "number",
+   "description": "Minimum time between completed in-play hero switches (ms)"
+  },
+  "invulnerableTime": {
+   "value": 250,
+   "type": "number",
+   "description": "Invulnerability granted after an in-play hero switch (ms)"
+  }
+ },
+ "enemyConfig": {
+  "maxHealth": {
+   "value": 50,
+   "type": "number",
+   "description": "Enemy max health"
+  },
+  "walkSpeed": {
+   "value": 80,
+   "type": "number",
+   "description": "Enemy walk speed"
+  },
+  "damage": {
+   "value": 20,
+   "type": "number",
+   "description": "Enemy damage"
+  }
+ },
+ "bossConfig": {
+  "maxHealth": {
+   "value": 900,
+   "type": "number",
+   "description": "Tyrant max health"
+  },
+  "damage": {
+   "value": 22,
+   "type": "number",
+   "description": "Tyrant contact damage"
+  },
+  "speed": {
+   "value": 120,
+   "type": "number",
+   "description": "Tyrant movement speed"
+  },
+  "phaseTwo": {
+   "sameHeroDamageMultiplier": {
+    "value": 0.65,
+    "type": "number",
+    "description": "Damage multiplier after repeated hits without switching heroes; switching restores full damage"
+   },
+   "followupGapMs": {
+    "value": 240,
+    "type": "number",
+    "description": "Extra idle delay between fully recovered attacks in a Phase 2 pattern"
+   }
+  }
+ },
+ "heroes": {
+  "Arc": {
+   "id": "arc",
+   "name": "ARC",
+   "tagline": "PULSE ARMOUR",
+   "basicName": "PULSE SHOT",
+   "specialName": "FLIGHT MODE",
+   "ultimateName": "OVERCHARGE",
+   "maxHealth": 90,
+   "walkSpeed": 290,
+   "jumpPower": 740,
+   "attackDamage": 10,
+   "attackCooldown": 150,
+   "specialCooldown": 6000,
+   "ultimateCooldown": 14000,
+   "energyMax": 100,
+   "energyDrain": 34,
+   "energyRegen": 18,
+   "description": "Fast close-range pressure fighter. Rapid short-range pulse shots and superior mobility come with the smallest health pool."
+  },
+  "Tempest": {
+   "id": "tempest",
+   "name": "TEMPEST",
+   "tagline": "STORMCALLER",
+   "basicName": "STORM MAUL",
+   "specialName": "LIGHTNING BOLT",
+   "ultimateName": "SKYBREAKER",
+   "maxHealth": 120,
+   "walkSpeed": 275,
+   "jumpPower": 710,
+   "attackDamage": 18,
+   "attackCooldown": 280,
+   "specialCooldown": 3200,
+   "ultimateCooldown": 13000,
+   "energyMax": 100,
+   "energyDrain": 0,
+   "energyRegen": 0,
+   "description": "Mobile ranged controller. Frequent long-range lightning controls space, while the Storm Maul remains a slower close-range fallback."
+  },
+  "Bulwark": {
+   "id": "bulwark",
+   "name": "BULWARK",
+   "tagline": "THE UNBREAKABLE WALL",
+   "basicName": "SMASH FIST",
+   "specialName": "GROUND POUND",
+   "ultimateName": "EARTHSPLITTER",
+   "maxHealth": 220,
+   "walkSpeed": 185,
+   "jumpPower": 630,
+   "attackDamage": 32,
+   "attackCooldown": 440,
+   "specialCooldown": 5500,
+   "ultimateCooldown": 15000,
+   "energyMax": 100,
+   "energyDrain": 0,
+   "energyRegen": 0,
+   "description": "Armored defender. Exceptional durability and heavy knockback offset the slowest movement and attack recovery."
+  }
+ },
+ "levels": {
+  "Level1Scene": {
+   "name": "RUINED CITY",
+   "subtitle": "A CITY IN RUINS"
+  },
+  "Level2Scene": {
+   "name": "SKY FORTRESS",
+   "subtitle": "AIRBORNE OVER THE RUINS"
+  },
+  "Level3Scene": {
+   "name": "DEAD MOON",
+   "subtitle": "THE TYRANT AWAITS"
+  }
+ }
+}
