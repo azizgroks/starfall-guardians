@@ -2,7 +2,7 @@
 
 An original action platformer built with Phaser 3.90 + TypeScript + Vite.
 
-Play it: open `starfall-guardians-round2.html` in any modern browser. No server needed.
+Play it: open `starfall-guardians-final.html` in any modern browser. No server needed.
 Progress saves in the browser session only (the single-file build keeps saves in memory).
 
 ## Controls
@@ -31,5 +31,5 @@ Enemies: The Starless Host — Ward, Stiletto, Lancer.
 
 ## Status
 
-Round 2 re-development, Phases 1–25 verified (typecheck clean, build clean, tests 5/5).
-Phase 26 in progress at build time. All art, music, and story are original Starfall IP.
+Round 2 re-development complete — Phases 1–27 verified (typecheck clean, build clean, tests 5/5).
+All art, music, and story are original Starfall IP.
